@@ -3,7 +3,6 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18206807.svg)](https://doi.org/10.5281/zenodo.18206807)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![arXiv](https://img.shields.io/badge/arXiv-2501.XXXXX-b31b1b.svg)](https://arxiv.org/abs/2501.XXXXX)
 
 **Complete repository for the review paper:**  
 *"The Quantum Ontology of Light: From Wave-Particle Duality to Quantum Field Theory and Beyond"*
@@ -18,39 +17,46 @@ This repository contains all code, data, and LaTeX source files for the comprehe
 
 quantum-ontology-light/
 │
-├── paper/                          # LaTeX source files
-│   ├── main.tex                    # Main LaTeX document
-│   ├── references.bib              # Bibliography (BibTeX)
-│   ├── figures/                    # All figures (PDF, PNG)
-│   └── quantum_ontology_light.pdf  # Compiled PDF
+├── main.tex                    # Main LaTeX document
+├── references.bib              # Bibliography (BibTeX)
+├── The_Quantum_Ontology_of_Light.pdf  # Compiled PDF
 │
-├── code/                           # Python simulation code
-│   ├── quantum_simulations.py      # Main quantum optics simulations
-│   ├── data_analysis.py            # Data analysis and visualization
-│   └── quantum_optics_simulations.py  # Additional simulations
+├── quantum_simulations.py      # Main quantum optics simulations
+├── data_analysis.py            # Data analysis and visualization
+├── quantum_optics_simulations.py  # Additional simulations
 │
-├── data/                           # Generated simulation data
-│   ├── double_slit_data.csv        # Double-slit interference
-│   ├── hom_dip_data.csv            # Hong-Ou-Mandel dip
-│   ├── photon_statistics.csv       # Photon number distributions
-│   └── casimir_force.csv           # Casimir force calculations
+├── images/                     # All figures used in paper
+│   ├── banner_image.png
+│   ├── double_slit_quantum.png
+│   ├── feynman_diagram.png
+│   ├── historical_development.png
+│   ├── photoelectric_modern.png
+│   ├── photon_localization.png
+│   ├── qft_photon.png
+│   ├── quantum_eraser.png
+│   └── squeezed_light.png
 │
-├── figures/                        # Generated figures
-│   ├── double_slit.png             # Interference pattern
-│   ├── hom_dip.png                 # HOM dip visualization
-│   ├── photon_statistics.png       # Statistics comparison
-│   ├── casimir_effect.png          # Casimir force plot
-│   └── composite_figure.png        # All results combined
+├── data/                       # Generated simulation data
+│   ├── double_slit_data.csv
+│   ├── hom_dip_data.csv
+│   ├── photon_statistics.csv
+│   └── casimir_force.csv
 │
-├── docs/                           # Documentation
-│   └── zenodo_metadata.md          # Zenodo metadata description
+├── figures/                    # Generated analysis figures
+│   ├── double_slit.png
+│   ├── hom_dip.png
+│   ├── photon_statistics.png
+│   ├── casimir_effect.png
+│   └── composite_figure.png
 │
-├── requirements.txt                # Python dependencies
-├── Makefile                        # LaTeX compilation
-├── README.md                       # This file
-└── LICENSE                         # License file
+├── requirements.txt            # Python dependencies
+├── Makefile                    # LaTeX compilation automation
+├── README.md                   # This file
+└── .gitignore                  # Git ignore file
 
 ```
+
+*Note: `data/` and `figures/` directories will be created when you run the simulations.*
 
 ## 🚀 Quick Start
 
@@ -69,7 +75,7 @@ pip install -r requirements.txt
 3. Generate Simulation Data
 
 ```bash
-python code/quantum_simulations.py
+python quantum_simulations.py
 ```
 
 This will create CSV files in the data/ directory.
@@ -77,7 +83,7 @@ This will create CSV files in the data/ directory.
 4. Run Analysis and Generate Figures
 
 ```bash
-python code/data_analysis.py
+python data_analysis.py
 ```
 
 This will generate publication-quality figures in the figures/ directory.
@@ -91,7 +97,6 @@ make paper
 Or manually:
 
 ```bash
-cd paper
 pdflatex main.tex
 bibtex main
 pdflatex main.tex
@@ -144,11 +149,13 @@ Key findings from simulations:
 
 Python Packages:
 
-· numpy >= 1.21.0
-· scipy >= 1.7.0
-· matplotlib >= 3.5.0
-· pandas >= 1.3.0
-· seaborn >= 0.11.0
+```bash
+numpy>=1.21.0
+scipy>=1.7.0
+matplotlib>=3.5.0
+pandas>=1.3.0
+seaborn>=0.11.0
+```
 
 LaTeX Distribution:
 
@@ -199,10 +206,12 @@ ORCID: 0009-0000-0000-0000
 
 🔗 Links
 
-· Paper PDF: Download
-· Zenodo Record: 10.5281/zenodo.18206807
-· arXiv: 2501.XXXXX [quant-ph]
-· GitHub Repository: anshuman365/quantum-ontology-light
+· Paper PDF: [The_Quantum_Ontology_of_Light.pdf](https://anshuman365.github.io/research/paper/assets/research/paper/46753/The_Quantum_Ontology_of_Light.pdf)
+
+· Zenodo Record: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18206807.svg)](https://doi.org/10.5281/zenodo.18206807)
+
+· GitHub Repository: [github.com/anshuman365/quantum-ontology-light](https://github.com/anshuman365/quantum-ontology-light)
+
 
 ---
 
